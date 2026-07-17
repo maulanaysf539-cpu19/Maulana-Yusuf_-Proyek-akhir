@@ -1,0 +1,6 @@
+# LostLink tidak membutuhkan library eksternal.
+# Semua modul yang dipakai (tkinter, sqlite3, datetime) sudah termasuk
+# dalam instalasi standar Python 3 (>= 3.8).
+#
+# Jika ingin di-build menjadi .exe, install PyInstaller terlebih dahulu:
+# pip install pyinstaller
